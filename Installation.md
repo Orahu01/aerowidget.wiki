@@ -7,12 +7,12 @@
 
 ## ダウンロード
 
-[Releases ページ](https://github.com/Orahu01/wallpaper/releases/latest) から、用途に合わせてどちらかを選びます。
+[Releases ページ](https://github.com/Orahu01/aerowidget/releases/latest) から、用途に合わせてどちらかを選びます。
 
 | ファイル | こんな人向け |
 |---|---|
-| **WidgetWall-Setup-x.x.x.exe** | はじめての方。ワンクリックインストール、自動でデスクトップにショートカット作成、**自動アップデートが使えます** |
-| **WidgetWall-Portable-x.x.x.exe** | インストールしたくない/USB などから持ち運びたい方。手動更新のみ |
+| **AeroWidget-Setup-x.x.x.exe** | はじめての方。ワンクリックインストール、自動でデスクトップにショートカット作成、**自動アップデートが使えます** |
+| **AeroWidget-Portable-x.x.x.exe** | インストールしたくない/USB などから持ち運びたい方。手動更新のみ |
 
 ## 初回起動
 
@@ -35,14 +35,14 @@
 
 手動で確認したい場合は、一般タブの「確認」ボタンを押してください。
 
-ポータブル版は自動更新に対応していないため、[Releases ページ](https://github.com/Orahu01/wallpaper/releases/latest) から新しい exe を都度ダウンロードしてください。
+ポータブル版は自動更新に対応していないため、[Releases ページ](https://github.com/Orahu01/aerowidget/releases/latest) から新しい exe を都度ダウンロードしてください。
 
 ## アンインストール
 
 設定画面の **一般タブ → 「アンインストール」** ボタンから、専用のアンインストーラを起動できます。
 
-- 壁紙・ウィジェットは消えますが、**設定ファイルは残ります**（`%APPDATA%\widgetwall`）。再インストールすれば元の状態に戻ります
+- 壁紙・ウィジェットは消えますが、**設定ファイルは残ります**（`%APPDATA%\aerowidget`）。再インストールすれば元の状態に戻ります
 - ポータブル版の場合は exe ファイルを削除するだけで完了です
 - Windows の「アプリと機能」からもアンインストールできます
 
-完全に設定も削除したい場合は、アンインストール後に `%APPDATA%\widgetwall` フォルダを手動で削除してください。
+完全に設定も削除したい場合は、アンインストール後に `%APPDATA%\aerowidget` フォルダを手動で削除してください。

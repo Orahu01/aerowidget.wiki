@@ -2,7 +2,7 @@
 
 ### 無料ですか？
 
-はい、完全無料・オープンソース (MIT License) です。ソースコードは[このリポジトリ](https://github.com/Orahu01/wallpaper)で公開しています。
+はい、完全無料・オープンソース (MIT License) です。ソースコードは[このリポジトリ](https://github.com/Orahu01/aerowidget)で公開しています。
 
 ### Mac / Linux では使えますか？
 
@@ -10,7 +10,7 @@
 
 ### Wallpaper Engine と何が違いますか？
 
-Wallpaper Engine は Steam 上の有料ソフトで、コミュニティ製の壁紙（アニメーション・シェーダーなど）を配信するプラットフォームとしての側面が強いアプリです。WidgetWall は無料・オープンソースで、時計や天気、PC の状態などの「実用的なウィジェット」を自分好みにレイアウトすることに特化しています。
+Wallpaper Engine は Steam 上の有料ソフトで、コミュニティ製の壁紙（アニメーション・シェーダーなど）を配信するプラットフォームとしての側面が強いアプリです。AeroWidget は無料・オープンソースで、時計や天気、PC の状態などの「実用的なウィジェット」を自分好みにレイアウトすることに特化しています。
 
 ### PC が重くなりませんか？
 
@@ -50,4 +50,4 @@ Wallpaper Engine は Steam 上の有料ソフトで、コミュニティ製の�
 
 ### 要望・不具合報告はどこにすればいいですか？
 
-[Issues](https://github.com/Orahu01/wallpaper/issues) からお願いします。
+[Issues](https://github.com/Orahu01/aerowidget/issues) からお願いします。

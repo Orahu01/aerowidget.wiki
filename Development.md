@@ -1,11 +1,11 @@
 # 開発者向け情報
 
-WidgetWall は Electron 製のデスクトップアプリです。ネイティブ Windows API 呼び出しには [koffi](https://koffi.dev/)（FFI ライブラリ）を使っています。
+AeroWidget は Electron 製のデスクトップアプリです。ネイティブ Windows API 呼び出しには [koffi](https://koffi.dev/)（FFI ライブラリ）を使っています。
 
 ## セットアップ
 
 ```bash
-git clone https://github.com/Orahu01/wallpaper.git
+git clone https://github.com/Orahu01/aerowidget.git
 cd wallpaper
 npm install
 npm start          # 開発モードで起動
@@ -22,7 +22,7 @@ npm run dist        # Windows 向け exe をビルド (dist/)
 src/
   main/            # メインプロセス
     main.js          # ウィンドウ管理・IPC・トレイ・全体の配線
-    config.js        # 設定の読み書き (%APPDATA%/widgetwall/config.json)
+    config.js        # 設定の読み書き (%APPDATA%/aerowidget/config.json)
     wallpaperAttach.js  # WorkerW へのアタッチ (壁紙の核となる仕組み)
     monitors.js      # 物理モニタの列挙・Electron ディスプレイとの対応付け
     weather.js       # Open-Meteo

@@ -1,10 +1,14 @@
-# WidgetWall Wiki
+# AeroWidget Wiki
 
-**WidgetWall** は、デスクトップアイコンの背面に時計・天気・PC の状態・メモなどを自由に配置できる、Windows 用の軽量ウィジェット壁紙アプリです。
+**AeroWidget** は、デスクトップアイコンの背面に時計・天気・PC の状態・メモなどを自由に配置できる、Windows 用の軽量ウィジェット壁紙アプリです。
 
-- 🔗 [紹介ページ](https://orahu01.github.io/wallpaper/)
-- ⬇ [最新版をダウンロード](https://github.com/Orahu01/wallpaper/releases/latest)
-- 📄 [README](https://github.com/Orahu01/wallpaper#readme)
+- 🔗 [紹介ページ](https://orahu01.github.io/aerowidget/)
+- ⬇ [最新版をダウンロード](https://github.com/Orahu01/aerowidget/releases/latest)
+- 📄 [README](https://github.com/Orahu01/aerowidget#readme)
+
+> **v5.4.0 で「WidgetWall」から「AeroWidget」に改名しました。**
+> 同名のアプリが Mac App Store にあったためです。
+> 更新すると設定は自動で引き継がれます (旧フォルダは残るので元にも戻せます)。
 
 ## このWikiの構成
 
@@ -24,4 +28,4 @@
 
 ## サポート
 
-不具合報告・要望は [Issues](https://github.com/Orahu01/wallpaper/issues) までお願いします。
+不具合報告・要望は [Issues](https://github.com/Orahu01/aerowidget/issues) までお願いします。
