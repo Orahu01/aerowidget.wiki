@@ -7,7 +7,6 @@
 - 📄 [README](https://github.com/Orahu01/aerowidget#readme)
 
 > **v5.4.0 で「WidgetWall」から「AeroWidget」に改名しました。**
-> 同名のアプリが Mac App Store にあったためです。
 > 更新すると設定は自動で引き継がれます (旧フォルダは残るので元にも戻せます)。
 
 ## このWikiの構成
